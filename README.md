@@ -56,4 +56,6 @@ This project incorporates many GIS techniques and workflows:
 ---
 **Created by Brooklyn House**
 
+*The complete ArcGIS Pro project package (.ppkx) is available upon request. (2.33 GB File)*
+
 *Independent GIS Portfolio Project* | 2026
