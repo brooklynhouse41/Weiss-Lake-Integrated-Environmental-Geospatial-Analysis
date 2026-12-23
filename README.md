@@ -42,4 +42,17 @@ This project incorporates many GIS techniques and workflows:
 - [Primary & Secondary Roads](https://www.census.gov/cgi-bin/geo/shapefiles/index.php?year=2026&layergroup=Roads)
 - [Elevation Data](https://www.sciencebase.gov/catalog/item/6a28c7821ba49b7efced8597)
 - [Land Cover Data](https://www.mrlc.gov/viewer/?utm_source=chatgpt.com)
-  
+
+## Skills Demonstrated:
+- ArcGIS Pro
+- Geographic Data Management
+- Spatial Analysis
+- Raster & Vector Processing
+- Hydrological Modeling
+- Environmental GIS
+- Geospatial Data Visualization
+- Cartographic Design
+
+---
+**Created by Brooklyn House**
+*Independent GIS Portfolio Project* | 2026
