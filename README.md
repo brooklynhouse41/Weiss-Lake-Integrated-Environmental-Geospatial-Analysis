@@ -55,4 +55,5 @@ This project incorporates many GIS techniques and workflows:
 
 ---
 **Created by Brooklyn House**
+
 *Independent GIS Portfolio Project* | 2026
